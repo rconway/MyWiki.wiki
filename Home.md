@@ -1,3 +1,3 @@
 Some useful notes...
 
-[Jekyll (static site generation)](jekyll)
+[Jekyll (static site generation)](jekyll-static-site-generator)
