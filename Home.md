@@ -1,0 +1,3 @@
+Some useful notes...
+
+[Jekyll (static site generation)](jekyll)
