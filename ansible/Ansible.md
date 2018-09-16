@@ -17,12 +17,14 @@ ansible --version
 
 In directory `ansible/`...
 
-```ansible.cfg
+File `ansible.cfg`...
+```ini
 [defaults]
 inventory = hosts
 ```
 
-```hosts
+File `hosts`...
+```ini
 [all]
 ubuntu-01
 ```
