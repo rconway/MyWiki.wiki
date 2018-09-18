@@ -33,20 +33,22 @@ File `ansible.cfg`...
 ```ini
 [defaults]
 inventory = hosts
+remote_user = rconway
 ```
 
-File `hosts`...
+File `hosts` in `ini` format...
 ```ini
 [all]
 ubuntu-01
 ```
+File `hosts` in `yaml` format...
 ```yaml
 all:
   hosts:
-    10.131.39.250:
+    ubuntu-01:
       ansible_user: root
-    10.131.87.66:
-    10.131.87.69:
+    ubuntu-02:
+    ubuntu-03:
 ```
 
 ## Quick Check
