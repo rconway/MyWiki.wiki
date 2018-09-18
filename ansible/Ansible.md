@@ -40,6 +40,14 @@ File `hosts`...
 [all]
 ubuntu-01
 ```
+```yaml
+all:
+  hosts:
+    10.131.39.250:
+      ansible_user: root
+    10.131.87.66:
+    10.131.87.69:
+```
 
 ## Quick Check
 
