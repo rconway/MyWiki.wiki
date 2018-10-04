@@ -114,12 +114,17 @@ $ kubectl get namespaces
 
 Generally, Kubernetes creates two default Namespaces: kube-system and default. The kube-system Namespace contains the objects created by the Kubernetes system. The default Namespace contains the objects which belong to any other Namespace. By default, we connect to the default Namespace. kube-public is a special Namespace, which is readable by all users and used for special purposes, like bootstrapping a cluster.
 
-## Ingres
+## Ingress
 
 An Ingress is a collection of rules that allow inbound connections to reach the cluster Services.
 
 With Services, routing rules are attached to a given Service. They exist for as long as the Service exists. If we can somehow decouple the routing rules from the application, we can then update our application without worrying about its external access. This can be done using the Ingress resource.
 
+To allow the inbound connection to reach the cluster Services, Ingress configures a Layer 7 HTTP load balancer for Services. Users don't connect directly to a Service. Users reach the Ingress endpoint, and, from there, the request is forwarded to the respective Service.
+
+### Ingress Controller
+
+An Ingress Controller is an application which watches the Master Node's API server for changes in the Ingress resources and updates the Layer 7 Load Balancer accordingly. Kubernetes has different Ingress Controllers, and, if needed, we can also build our own. GCE L7 Load Balancer and Nginx Ingress Controller are examples of Ingress Controllers.
 
 ## Jobs
 
