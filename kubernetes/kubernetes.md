@@ -113,3 +113,16 @@ $ kubectl get namespaces
 ```
 
 Generally, Kubernetes creates two default Namespaces: kube-system and default. The kube-system Namespace contains the objects created by the Kubernetes system. The default Namespace contains the objects which belong to any other Namespace. By default, we connect to the default Namespace. kube-public is a special Namespace, which is readable by all users and used for special purposes, like bootstrapping a cluster.
+
+## Ingres
+
+An Ingress is a collection of rules that allow inbound connections to reach the cluster Services.
+
+With Services, routing rules are attached to a given Service. They exist for as long as the Service exists. If we can somehow decouple the routing rules from the application, we can then update our application without worrying about its external access. This can be done using the Ingress resource.
+
+
+## Jobs
+
+A Job creates one or more Pods to perform a given task. The Job object takes the responsibility of Pod failures. It makes sure that the given task is completed successfully. Once the task is over, all the Pods are terminated automatically.
+
+Starting with the Kubernetes 1.4 release, we can also perform Jobs at specified times/dates, such as cron jobs.
