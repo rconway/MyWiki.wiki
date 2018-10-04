@@ -12,9 +12,6 @@ Containerised applications are deployed to the cluster.
 $ kubectl version
 $ kubectl cluster-info
 $ kubectl get nodes
-$ kubectl version
-$ kubectl version
-$ kubectl version
 ```
 
 More generally useful commands...
@@ -83,7 +80,7 @@ Services can be exposed in different ways by specifying a type in the ServiceSpe
 If we have numerous users whom we would like to organize into teams/projects, we can partition the Kubernetes cluster into sub-clusters using Namespaces.
 
 ```bash
-kubectl get namespaces
+$ kubectl get namespaces
 ```
 
 Generally, Kubernetes creates two default Namespaces: kube-system and default. The kube-system Namespace contains the objects created by the Kubernetes system. The default Namespace contains the objects which belong to any other Namespace. By default, we connect to the default Namespace. kube-public is a special Namespace, which is readable by all users and used for special purposes, like bootstrapping a cluster.
