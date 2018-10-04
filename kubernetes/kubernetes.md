@@ -62,7 +62,7 @@ The containers in a Pod share an IP Address and port space, are always co-locate
 $ kubectl get pods
 ```
 
-# Services
+## Services
 
 A Service in Kubernetes is an abstraction which defines a logical set of Pods and a policy by which to access them. Services enable a loose coupling between dependent Pods.
 
