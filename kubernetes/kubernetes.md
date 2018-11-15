@@ -1,5 +1,7 @@
 # Kubernetes (K8S)
 
+Quick setup: [Your instant Kubernetes cluster](https://blog.alexellis.io/your-instant-kubernetes-cluster/)
+
 ## Kubernetes Cluster
 
 Cluster of machines, (e.g. VMs), normally at least three, in which there is one master and the rest are nodes.
